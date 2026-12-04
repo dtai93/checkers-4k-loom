@@ -22,3 +22,5 @@ it speaks a line-JSON lab protocol on stdin/stdout.
 MIT, see `LICENSE`.
 
 Gen-1 gate: 120 grade-local trials, mean 1367 Elo local, bank 6.5M nodes, level-aware contempt.
+Entrypoint packed with the kit compress command from readable source.
+Repository stays public through verification.
